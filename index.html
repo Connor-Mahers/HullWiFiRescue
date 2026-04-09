@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hull WiFi Rescue</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        header {
+            width: 100%;
+            display: flex;
+            flex-direction: column; /* stack logo above header */
+            align-items: center; /* centre everything */
+            margin-bottom: 40px;
+            padding-top: 20px;
+        }
+
+        /* Logo image */
+        .logo img {
+            height: 300px; /* adjust size as you like */
+            width: auto;
+            margin-bottom: 20px; /* space between logo and header */
+        }
+
+        /* Header text */
+        h1 {
+            font-size: 4rem; /* 2x bigger */
+            text-align: center;
+            margin: 0;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 90%;
+            max-width: 500px;
+            background-color: #ffc0cb;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, textarea {
+            margin-bottom: 15px;
+            padding: 10px;
+            font-size: 1rem;
+            border: 1px solid #000000;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px;
+            font-size: 1rem;
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="house wifi.png" alt="Hull WiFi Rescue Logo">
+        </div>
+        <h1>Welcome to Hull WiFi Rescue</h1>
+    </header>
+
+    <main>
+        <p>Please submit this contact form below and we will be happy to help.</p>
+
+        <form action="https://formsubmit.co/hullwifirescue@gmail.com" method="POST">
+            <!-- optional: prevent spam -->
+            <input type="hidden" name="_captcha" value="false">
+
+            <!-- form fields -->
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="text" name="contact" placeholder="Contact Details" required>
+            <textarea name="issue" placeholder="Brief Description of the Issue" rows="5" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+</body>
+</html>
